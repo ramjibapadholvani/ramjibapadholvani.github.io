@@ -1,1 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pages/admin.html
 
+Sitemap: https://ramjibapadholvani.github.io/sitemap.xml
