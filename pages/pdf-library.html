@@ -1,1 +1,100 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
+  <title>PDF સંગ્રહ અને પત્રિકા | પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</title>
+  <meta name="description" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણીના ભજન સંગ્રહ, સત્સંગ પત્રિકા અને મેળાવડા આમંત્રણ પત્રિકાની PDF ફાઇલો અહીંથી ડાઉનલોડ કરો.">
+
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <style>
+    body { background: #F4F7F6; }
+    .pdf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px 0;
+    }
+    .pdf-card {
+      background: #FFF;
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border-left: 5px solid #C62828;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pdf-icon { font-size: 2.2rem; margin-bottom: 10px; }
+    .pdf-card h3 { color: var(--text-dark); margin-bottom: 8px; font-size: 1.15rem; }
+    .pdf-card p { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px; }
+    .pdf-actions { display: flex; gap: 10px; }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <img src="../assets/images/logo/logo.png" alt="શ્રી રામજીબાપા" onerror="this.style.display='none'">
+        <span>શ્રી રામજીબાપા - ધોલવાણી</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">હોમ</a></li>
+        <li><a href="life-story.html">જીવન ચરિત્ર</a></li>
+        <li><a href="melavada.html">મેળાવડા</a></li>
+        <li><a href="gallery.html">ફોટો ગેલેરી</a></li>
+        <li><a href="pdf-library.html" class="active">PDF સંગ્રહ</a></li>
+        <li><a href="quotes.html">સુવિચારો</a></li>
+        <li><a href="contact.html">સંપર્ક</a></li>
+        <li><a href="submit-photo.html" class="btn-nav">+ ફોટો મોકલો</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-title" style="padding-top:40px; margin-bottom:10px;">
+      <h2>PDF સંગ્રહ અને સત્સંગ પત્રિકા</h2>
+      <p>ભજન સંગ્રહ, આમંત્રણ પત્રિકાઓ અને સાહિત્ય અહીંથી સીધું વાંચો અથવા ડાઉનલોડ કરો</p>
+    </div>
+
+    <div class="pdf-grid" id="pdfList">
+      <div class="pdf-card">
+        <div>
+          <div class="pdf-icon">📄</div>
+          <h3>શ્રી રામજીબાપા ભજન સંગ્રહ</h3>
+          <p>પૂનમ ભજન અને ગુરુવાર સત્સંગમાં ગવાતા પવિત્ર ભજનોની PDF.</p>
+        </div>
+        <div class="pdf-actions">
+          <a href="../assets/pdf/bhajan-sangrah.pdf" target="_blank" class="btn btn-outline">વાંચો</a>
+          <a href="../assets/pdf/bhajan-sangrah.pdf" download class="btn btn-primary">ડાઉનલોડ</a>
+        </div>
+      </div>
+
+      <div class="pdf-card">
+        <div>
+          <div class="pdf-icon">📜</div>
+          <h3>મેળાવડા આમંત્રણ પત્રિકા</h3>
+          <p>ધોલવાણી અને વિવિધ ગામોના સત્સંગ મેળાવડાની પત્રિકાઓ.</p>
+        </div>
+        <div class="pdf-actions">
+          <a href="../assets/pdf/melavada-patrika.pdf" target="_blank" class="btn btn-outline">વાંચો</a>
+          <a href="../assets/pdf/melavada-patrika.pdf" download class="btn btn-primary">ડાઉનલોડ</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">© 2026 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી | સર્વ હક્કો અનામત.</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
