@@ -6,16 +6,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
 
 :root {
-  --primary: #E65100;        /* ભગવો / કેસરી */
-  --primary-dark: #BF360C;
-  --accent: #D4AF37;         /* ગોલ્ડન */
-  --bg-cream: #FFFDF7;       /* સોફ્ટ ક્રીમ */
-  --bg-soft: #FFF5E6;
-  --text-dark: #2C2C2C;
-  --text-muted: #5F5F5F;
+  --primary: #5D1426;        /* રોયલ મરૂન (શાંત અને પ્રીમિયમ) */
+  --primary-dark: #3B0B17;   /* ડાર્ક મરૂન */
+  --secondary: #1E2A4A;      /* રોયલ નેવી બ્લુ (યુવા પેઢી માટે) */
+  --emerald: #14532D;        /* એમરાલ્ડ ગ્રીન (સેવા અને સંકલ્પ માટે) */
+  --accent: #D4AF37;         /* એન્ટિક ગોલ્ડ */
+  --bg-cream: #FAF7F2;       /* સોફ્ટ આઇવરી બેકગ્રાઉન્ડ */
+  --bg-soft: #F3EDE2;        /* લાઇટ સેન્ડ */
+  --text-dark: #1F2937;
+  --text-muted: #525E6E;
   --white: #FFFFFF;
-  --shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
-  --radius: 12px;
+  --shadow: 0 6px 22px rgba(30, 42, 74, 0.08);
+  --radius: 14px;
   --transition: all 0.3s ease;
 }
 
