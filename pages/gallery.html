@@ -1,1 +1,259 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
+  <title>HD ફોટો ગેલેરી | પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</title>
+  <meta name="description" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણીના સત્સંગ, મેળાવડા, પૂનમ ભજન અને સેવા કાર્યોની HD ફોટો ગેલેરી. ફોટા ડાઉનલોડ કરો અને Facebook, Instagram, WhatsApp પર શેર કરો.">
+
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <style>
+    body {
+      background-color: #181412; /* HD ફોટા ઉભરીને આવે તે માટે ડાર્ક ગેલેરી થીમ */
+      color: #F5F5F5;
+    }
+    .gallery-header {
+      text-align: center;
+      padding: 45px 0 25px;
+    }
+    .gallery-header h1 {
+      color: var(--accent);
+      font-size: 2rem;
+      margin-bottom: 8px;
+    }
+    .gallery-header p {
+      color: #CCCCCC;
+    }
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 25px;
+      border: 1px solid var(--accent);
+      background: transparent;
+      color: var(--accent);
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--accent);
+      color: #181412;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+      padding-bottom: 50px;
+    }
+    .gallery-card {
+      background: #241F1C;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #3A312B;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .gallery-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    .gallery-card img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+    }
+    .gallery-card-info {
+      padding: 12px 14px;
+    }
+    .gallery-card-info h3 {
+      font-size: 1rem;
+      color: #FFF;
+      margin-bottom: 4px;
+    }
+    .gallery-card-info span {
+      font-size: 0.85rem;
+      color: #BBBBBB;
+    }
+
+    /* ---------- HD Lightbox Modal ---------- */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.94);
+      z-index: 2000;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+    .lightbox.open {
+      display: flex;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 24px;
+      font-size: 2.2rem;
+      color: #FFF;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .lightbox-img {
+      max-width: 92vw;
+      max-height: 70vh;
+      border-radius: 10px;
+      border: 2px solid var(--accent);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+    .lightbox-title {
+      color: #FFF;
+      margin-top: 14px;
+      font-size: 1.15rem;
+      text-align: center;
+    }
+    .lightbox-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 16px;
+    }
+    .action-btn {
+      padding: 9px 16px;
+      border-radius: 25px;
+      border: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      color: #FFF;
+      text-decoration: none;
+    }
+    .btn-dl { background: #2E7D32; }
+    .btn-fb { background: #1877F2; }
+    .btn-wa { background: #25D366; }
+    .btn-ig { background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF); }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <img src="../assets/images/logo/logo.png" alt="શ્રી રામજીબાપા" onerror="this.style.display='none'">
+        <span>શ્રી રામજીબાપા - ધોલવાણી</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">હોમ</a></li>
+        <li><a href="life-story.html">જીવન ચરિત્ર</a></li>
+        <li><a href="melavada.html">મેળાવડા</a></li>
+        <li><a href="gallery.html" class="active">ફોટો ગેલેરી</a></li>
+        <li><a href="pdf-library.html">PDF સંગ્રહ</a></li>
+        <li><a href="quotes.html">સુવિચારો</a></li>
+        <li><a href="contact.html">સંપર્ક</a></li>
+        <li><a href="submit-photo.html" class="btn-nav">+ ફોટો મોકલો</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="gallery-header">
+      <h1>HD ફોટો ગેલેરી</h1>
+      <p>કોઈપણ ફોટા પર ક્લિક કરીને HD માં જુઓ, ડાઉનલોડ કરો અને Facebook / Instagram / WhatsApp પર શેર કરો.</p>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">બધા ફોટા</button>
+      <button class="filter-btn" data-filter="satsang">સત્સંગ</button>
+      <button class="filter-btn" data-filter="melavada">મેળાવડા</button>
+      <button class="filter-btn" data-filter="seva">સેવા કાર્યો</button>
+      <button class="filter-btn" data-filter="bhakt">ભક્તો દ્વારા</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-card" data-category="satsang" data-title="ધોલવાણી ધામ સત્સંગ">
+        <img src="../assets/images/gallery/sample-1.jpg" alt="ધોલવાણી ધામ સત્સંગ" onerror="this.src='https://via.placeholder.com/600x600/E65100/FFFFFF?text=Dholvani+Satsang'">
+        <div class="gallery-card-info">
+          <h3>ધોલવાણી ધામ સત્સંગ</h3>
+          <span>કેટેગરી: સત્સંગ</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="melavada" data-title="સત્સંગ મેળાવડો">
+        <img src="../assets/images/gallery/sample-2.jpg" alt="સત્સંગ મેળાવડો" onerror="this.src='https://via.placeholder.com/600x600/BF360C/FFFFFF?text=Satsang+Melavado'">
+        <div class="gallery-card-info">
+          <h3>સત્સંગ મેળાવડો</h3>
+          <span>કેટેગરી: મેળાવડા</span>
+        </div>
+      </div>
+
+      <div class="gallery-card" data-category="seva" data-title="રક્તતુલા અને સેવા કાર્ય">
+        <img src="../assets/images/gallery/sample-3.jpg" alt="રક્તતુલા અને સેવા કાર્ય" onerror="this.src='https://via.placeholder.com/600x600/2E7D32/FFFFFF?text=Seva+Karya'">
+        <div class="gallery-card-info">
+          <h3>રક્તતુલા અને સેવા કાર્ય</h3>
+          <span>કેટેગરી: સેવા કાર્યો</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- HD Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <img src="" alt="HD Photo" class="lightbox-img" id="lightboxImg">
+    <div class="lightbox-title" id="lightboxTitle"></div>
+    <div class="lightbox-actions">
+      <a href="#" download class="action-btn btn-dl" id="btnDownload">⬇ HD ડાઉનલોડ</a>
+      <button class="action-btn btn-fb" id="btnShareFB">Facebook શેર</button>
+      <button class="action-btn btn-wa" id="btnShareWA">WhatsApp શેર</button>
+      <button class="action-btn btn-ig" id="btnShareIG">Instagram શેર</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>શ્રી રામજીબાપા - ધોલવાણી</h3>
+          <p>રામ રામ રોડ, મુ.પો. ધોલવાણી, તા. ભિલોડા, જિ. અરવલ્લી, ગુજરાત - 383245</p>
+        </div>
+        <div>
+          <h3>સોશિયલ મીડિયા</h3>
+          <ul>
+            <li><a href="https://www.youtube.com/c/shreemadramjibapa/videos" target="_blank" rel="noopener noreferrer">YouTube (@ShreeMadRamjibapa)</a></li>
+            <li><a href="submit-photo.html">તમારો ફોટો અપલોડ કરો</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>માહિતી</h3>
+          <ul>
+            <li><a href="about-us.html">અમારા વિશે</a></li>
+            <li><a href="privacy-policy.html">પ્રાઇવસી પોલિસી</a></li>
+            <li><a href="rules-regulations.html">નિયમો અને શરતો</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/gallery.js"></script>
+</body>
+</html>
