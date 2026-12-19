@@ -3,39 +3,182 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>નિયમો અને શરતો | પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <title>એડમિન પેનલ | શ્રી રામજીબાપા - ધોલવાણી</title>
+
   <link rel="stylesheet" href="../assets/css/global.css">
   <style>
-    .doc-box { max-width: 820px; margin: 40px auto; background: #FFF; padding: 32px; border-radius: var(--radius); box-shadow: var(--shadow); }
-    .doc-box h1 { color: var(--primary); margin-bottom: 14px; }
-    .doc-box ul { padding-left: 20px; margin-top: 10px; }
-    .doc-box li { margin-bottom: 10px; line-height: 1.75; }
+    body { background: #F0F2F5; }
+    .admin-login {
+      max-width: 420px;
+      margin: 70px auto;
+      background: #FFF;
+      padding: 32px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border-top: 5px solid var(--primary);
+    }
+    .admin-dashboard {
+      display: none;
+      padding: 30px 0;
+    }
+    .admin-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FFF;
+      padding: 16px 22px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .admin-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+    }
+    .panel-card {
+      background: #FFF;
+      padding: 22px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .panel-card h3 {
+      color: var(--primary);
+      margin-bottom: 14px;
+      border-bottom: 2px solid var(--bg-soft);
+      padding-bottom: 8px;
+    }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-weight: 600; margin-bottom: 5px; font-size: 0.9rem; }
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid #CCC;
+      border-radius: 6px;
+      font-family: inherit;
+    }
+    .pending-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px;
+      border: 1px solid #EEE;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .pending-item img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .btn-sm { padding: 6px 12px; font-size: 0.8rem; border-radius: 6px; border: none; cursor: pointer; color: #FFF; }
+    .btn-approve { background: #2E7D32; }
+    .btn-delete { background: #C62828; }
   </style>
 </head>
 <body>
-  <header class="navbar">
-    <div class="container nav-container">
-      <a href="../index.html" class="brand"><span>શ્રી રામજીબાપા - ધોલવાણી</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="../index.html">હોમ</a></li>
-        <li><a href="gallery.html">ફોટો ગેલેરી</a></li>
-        <li><a href="contact.html">સંપર્ક</a></li>
-      </ul>
+
+  <!-- Login Screen -->
+  <div class="container">
+    <div class="admin-login" id="loginSection">
+      <h2 style="text-align:center; color:var(--primary); margin-bottom:18px;">એડમિન લોગિન</h2>
+      <form id="adminLoginForm">
+        <div class="form-group">
+          <label for="adminEmail">ઈમેલ એડ્રેસ</label>
+          <input type="email" id="adminEmail" required placeholder="admin@example.com">
+        </div>
+        <div class="form-group">
+          <label for="adminPassword">પાસવર્ડ</label>
+          <input type="password" id="adminPassword" required placeholder="••••••••">
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">લોગિન કરો</button>
+      </form>
+      <p style="font-size:0.85rem; color:#666; text-align:center; margin-top:14px;">
+        (Firebase Authentication જોડ્યા પછી અહીંથી ઓફિશિયલ લોગિન થશે.)
+      </p>
+      <div style="text-align:center; margin-top:12px;">
+        <a href="../index.html" style="color:var(--primary); font-size:0.9rem;">← હોમ પેજ પર પાછા જાઓ</a>
+      </div>
     </div>
-  </header>
-  <main class="container">
-    <div class="doc-box">
-      <h1>નિયમો અને શરતો (Rules & Regulations)</h1>
-      <ul>
-        <li>વેબસાઇટ પર માત્ર <strong>પરમ પૂજ્યશ્રી રામજીબાપા, સત્સંગ, મેળાવડા અને સેવા કાર્યો</strong> સંબંધિત પવિત્ર ફોટા જ અપલોડ કરવા.</li>
-        <li>કોઈપણ અયોગ્ય, વાંધાજનક કે કોપીરાઇટ ભંગ કરતી સામગ્રી અપલોડ કરવી નહીં.</li>
-        <li>ફોટો અપલોડ કર્યા પછી તેને મંજૂર (Approve) કે રદ (Reject/Delete) કરવાનો સંપૂર્ણ અધિકાર વેબસાઇટ એડમિનનો રહેશે.</li>
-        <li>વેબસાઇટ પર આપવામાં આવેલા સત્સંગના સમય અને મેળાવડાની તારીખોમાં ફેરફાર શક્ય છે, તેથી મુસાફરી પહેલા સંપર્ક કરી ખાતરી કરી લેવી.</li>
-      </ul>
+
+    <!-- Admin Dashboard -->
+    <div class="admin-dashboard" id="dashboardSection">
+      <div class="admin-header">
+        <div>
+          <h2 style="color:var(--primary);">શ્રી રામજીબાપા - એડમિન ડેશબોર્ડ</h2>
+          <p style="font-size:0.9rem; color:#666;">મેળાવડા, PDF અને ભક્તોના ફોટા અહીંથી મેનેજ કરો</p>
+        </div>
+        <button class="btn btn-outline" id="logoutBtn">લોગઆઉટ</button>
+      </div>
+
+      <div class="admin-grid">
+        <!-- Add Upcoming Event -->
+        <div class="panel-card">
+          <h3>+ નવો મેળાવડો / કાર્યક્રમ ઉમેરો</h3>
+          <form id="addEventForm">
+            <div class="form-group">
+              <label>કાર્યક્રમનું નામ</label>
+              <input type="text" required placeholder="દા.ત. પૂનમ ભજન">
+            </div>
+            <div class="form-group">
+              <label>તારીખ અને સમય</label>
+              <input type="text" required placeholder="દા.ત. 20 ડિસેમ્બર, રાત્રે 8:30">
+            </div>
+            <div class="form-group">
+              <label>સ્થળ</label>
+              <input type="text" required placeholder="ધોલવાણી, ભિલોડા">
+            </div>
+            <div class="form-group">
+              <label>વિગત</label>
+              <textarea rows="3" placeholder="મેળાવડાની ટૂંકી માહિતી..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">મેળાવડો સેવ કરો</button>
+          </form>
+        </div>
+
+        <!-- Approve User Photos -->
+        <div class="panel-card">
+          <h3>ભક્તોના પેન્ડિંગ ફોટા (Approval)</h3>
+          <p style="font-size:0.85rem; color:#666; margin-bottom:12px;">
+            અપ્રુવ કરેલા ફોટા 3×3 Marquee અને HD ગેલેરીમાં દેખાશે.
+          </p>
+          <div id="pendingPhotosList">
+            <div class="pending-item">
+              <img src="https://via.placeholder.com/60x60/E65100/FFFFFF?text=Photo" alt="Pending">
+              <div style="flex:1;">
+                <div style="font-weight:700; font-size:0.9rem;">પૂનમ ભજન ધોલવાણી</div>
+                <div style="font-size:0.8rem; color:#666;">મોકલનાર: રમેશભાઈ પટેલ</div>
+              </div>
+              <button class="btn-sm btn-approve" onclick="alert('Firebase કનેક્ટ થયા પછી આ ફોટો લાઇવ થશે.')">Approve</button>
+              <button class="btn-sm btn-delete" onclick="this.parentElement.remove()">Delete</button>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-  </main>
-  <footer class="footer"><div class="container"><div class="footer-bottom">© 2026 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</div></div></footer>
-  <script src="../assets/js/main.js"></script>
+  </div>
+
+  <script>
+    document.getElementById("adminLoginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      // ડેમો પ્રિવ્યૂ માટે — લાઇવ કરતી વખતે Firebase Auth થી બદલવું
+      document.getElementById("loginSection").style.display = "none";
+      document.getElementById("dashboardSection").style.display = "block";
+    });
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      document.getElementById("dashboardSection").style.display = "none";
+      document.getElementById("loginSection").style.display = "block";
+    });
+    document.getElementById("addEventForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      alert("મેળાવડાની વિગત નોંધાઈ ગઈ છે (Firebase કનેક્ટ થયા પછી લાઇવ સેવ થશે).");
+      e.target.reset();
+    });
+  </script>
 </body>
 </html>
