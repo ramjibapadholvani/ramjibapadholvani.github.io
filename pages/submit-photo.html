@@ -1,1 +1,194 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
+  <title>ફોટો અપલોડ કરો | પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</title>
+  <meta name="description" content="પરમ પૂજ્યશ્રી રામજીબાપા ધોલવાણીના સત્સંગ, મેળાવડા અને સેવા કાર્યોના તમારા ફોટા વેબસાઇટ પર મૂકવા અહીં અપલોડ કરો.">
+
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <style>
+    .form-wrapper {
+      max-width: 650px;
+      margin: 40px auto;
+      background: #FFF;
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border-top: 5px solid var(--primary);
+    }
+    .form-wrapper h1 {
+      color: var(--primary);
+      font-size: 1.7rem;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+    .form-note {
+      background: var(--bg-soft);
+      border-left: 4px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      margin-bottom: 22px;
+      color: #5C4315;
+    }
+    .form-group {
+      margin-bottom: 18px;
+    }
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-dark);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #D8D8D8;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(230, 81, 0, 0.12);
+    }
+    .preview-box {
+      margin-top: 12px;
+      display: none;
+      text-align: center;
+    }
+    .preview-box img {
+      max-width: 240px;
+      max-height: 240px;
+      margin: 0 auto;
+      border-radius: 10px;
+      border: 2px solid var(--accent);
+      object-fit: cover;
+    }
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.9rem;
+    }
+    .checkbox-group input {
+      width: auto;
+      margin-top: 5px;
+    }
+    .status-msg {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 8px;
+      display: none;
+      font-weight: 600;
+      text-align: center;
+    }
+    .status-msg.success {
+      background: #E8F5E9;
+      color: #2E7D32;
+      display: block;
+    }
+    .status-msg.error {
+      background: #FFEBEE;
+      color: #C62828;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <img src="../assets/images/logo/logo.png" alt="શ્રી રામજીબાપા" onerror="this.style.display='none'">
+        <span>શ્રી રામજીબાપા - ધોલવાણી</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">હોમ</a></li>
+        <li><a href="life-story.html">જીવન ચરિત્ર</a></li>
+        <li><a href="melavada.html">મેળાવડા</a></li>
+        <li><a href="gallery.html">ફોટો ગેલેરી</a></li>
+        <li><a href="pdf-library.html">PDF સંગ્રહ</a></li>
+        <li><a href="quotes.html">સુવિચારો</a></li>
+        <li><a href="contact.html">સંપર્ક</a></li>
+        <li><a href="submit-photo.html" class="btn-nav active">+ ફોટો મોકલો</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="form-wrapper">
+      <h1>તમારો ફોટો વેબસાઇટ પર મોકલો</h1>
+      <div class="form-note">
+        <strong>સૂચના:</strong> તમે મોકલેલા ફોટાને પહેલા એડમિન દ્વારા ચેક કરવામાં આવશે. અપ્રુવ થયા બાદ જ તે હોમ પેજના <strong>3×3 Marquee</strong> અને <strong>HD ગેલેરી</strong> માં દેખાશે.
+      </div>
+
+      <form id="submitPhotoForm">
+        <div class="form-group">
+          <label for="userName">તમારું પૂરું નામ *</label>
+          <input type="text" id="userName" required maxlength="60" placeholder="દા.ત. રમેશભાઈ પટેલ">
+        </div>
+
+        <div class="form-group">
+          <label for="userVillage">ગામ / શહેર *</label>
+          <input type="text" id="userVillage" required maxlength="50" placeholder="દા.ત. ધોલવાણી / ભિલોડા">
+        </div>
+
+        <div class="form-group">
+          <label for="photoCategory">કેટેગરી પસંદ કરો *</label>
+          <select id="photoCategory" required>
+            <option value="satsang">સત્સંગ</option>
+            <option value="melavada">મેળાવડા</option>
+            <option value="seva">સેવા કાર્યો / રક્તતુલા</option>
+            <option value="bhakt">ભક્તોના દર્શન</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="photoTitle">ફોટા વિશે ટૂંકી વિગત (ટાઇટલ) *</label>
+          <input type="text" id="photoTitle" required maxlength="80" placeholder="દા.ત. પૂનમ ભજન ધોલવાણી">
+        </div>
+
+        <div class="form-group">
+          <label for="photoFile">ફોટો પસંદ કરો (JPG / PNG / WEBP, મહત્તમ 5 MB) *</label>
+          <input type="file" id="photoFile" accept="image/jpeg, image/png, image/webp" required>
+          <div class="preview-box" id="previewBox">
+            <img id="previewImg" src="" alt="Preview">
+          </div>
+        </div>
+
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="agreeRules" required>
+          <label for="agreeRules" style="font-weight:400;">
+            હું <a href="rules-regulations.html" style="color:var(--primary); text-decoration:underline;">નિયમો અને શરતો</a> તથા <a href="privacy-policy.html" style="color:var(--primary); text-decoration:underline;">પ્રાઇવસી પોલિસી</a> સાથે સહમત છું અને આ ફોટો સત્સંગ/સેવા સંબંધિત પવિત્ર ફોટો છે.
+          </label>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;" id="submitBtn">ફોટો અપલોડ કરો</button>
+        <div class="status-msg" id="statusMsg"></div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">© 2026 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી | સર્વ હક્કો અનામત.</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/submit-photo.js"></script>
+</body>
+</html>
