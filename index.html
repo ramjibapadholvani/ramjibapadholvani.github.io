@@ -4,126 +4,106 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Security Meta Headers -->
+  <!-- સિક્યોરિટી મેટા હેડર્સ -->
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <!-- Primary SEO Meta Tags -->
-  <title>પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી | Shree Mad Ramjibapa Dholvani</title>
-  <meta name="description" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી (ભિલોડા, અરવલ્લી) ની ઓફિશિયલ વેબસાઇટ. નિયમિત સત્સંગ સમય, આગામી મેળાવડા, HD ફોટો ગેલેરી, PDF ભજન સંગ્રહ, YouTube વિડિયો અને સુવિચારો.">
-  <meta name="keywords" content="Ramjibapa Dholvani, Shree Mad Ramjibapa, રામજીબાપા ધોલવાણી, ધોલવાણી સત્સંગ, Bhiloda, Aravalli, Gujarati Satsang, Poonam Bhajan, Melavado">
-  <meta name="author" content="Shree Mad Ramjibapa - Dholvani">
+  <!-- મુખ્ય SEO મેટા ટેગ્સ -->
+  <title>પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી | સત્સંગ, સેવા અને યુવા સંકલ્પ</title>
+  <meta name="description" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી (ભિલોડા, અરવલ્લી) ની ઓફિશિયલ વેબસાઇટ. નિયમિત સત્સંગ સમય, આગામી મેળાવડા, પ્રવૃત્તિઓ, યુવા સંકલ્પ, HD ફોટો ગેલેરી અને PDF ભજન સંગ્રહ.">
+  <meta name="keywords" content="રામજીબાપા ધોલવાણી, પૂજ્યશ્રી રામજીબાપા, ધોલવાણી સત્સંગ, ભિલોડા, અરવલ્લી, પૂનમ ભજન, સત્સંગ મેળાવડો">
+  <meta name="author" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી">
   <link rel="canonical" href="https://ramjibapadholvani.github.io/">
 
-  <!-- Open Graph (WhatsApp / Facebook Share Preview) -->
+  <!-- WhatsApp / Facebook શેર પ્રિવ્યૂ -->
   <meta property="og:title" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી">
-  <meta property="og:description" content="આત્મા એજ પરમાત્મા — સત્સંગ, મેળાવડા, HD ફોટો ગેલેરી, PDF ભજન સંગ્રહ અને YouTube વિડિયો.">
+  <meta property="og:description" content="આત્મા એજ પરમાત્મા — સત્સંગ, મેળાવડા, યુવા સંકલ્પ, HD ફોટો ગેલેરી અને ભજન સંગ્રહ.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ramjibapadholvani.github.io/">
-  <meta property="og:image" content="https://ramjibapadholvani.github.io/assets/images/logo/og-image.jpg">
+  <meta property="og:image" content="https://ramjibapadholvani.github.io/assets/images/hero/ramjibapa.jpeg">
 
-  <!-- Google Structured Data (SEO Schema) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Shree Mad Ramjibapa - Dholvani",
-    "url": "https://ramjibapadholvani.github.io/",
-    "telephone": "+918511664426",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Ram Ram Road, At & Po: Dholvani",
-      "addressLocality": "Bhiloda",
-      "addressRegion": "Gujarat",
-      "postalCode": "383245",
-      "addressCountry": "IN"
-    },
-    "sameAs": [
-      "https://www.youtube.com/c/shreemadramjibapa/videos"
-    ]
-  }
-  </script>
-
-  <!-- Common & Marquee CSS -->
+  <!-- CSS -->
   <link rel="stylesheet" href="assets/css/global.css">
   <link rel="stylesheet" href="assets/css/marquee-gallery.css">
 
   <style>
-    /* ---------- Home Specific Styles ---------- */
-    .hero-slider {
-      background: linear-gradient(135deg, #BF360C 0%, #E65100 55%, #FF8F00 100%);
-      color: #FFF;
-      padding: 68px 0;
-      text-align: center;
+    /* ---------- નવો પ્રોફેશનલ હીરો સેક્શન ---------- */
+    .hero-section {
+      background: linear-gradient(135deg, #2D0A14 0%, #5D1426 55%, #1E2A4A 100%);
+      color: #FFFFFF;
+      padding: 60px 0;
       position: relative;
       overflow: hidden;
     }
-    .slide-item {
-      display: none;
-      animation: fadeIn 0.6s ease;
-    }
-    .slide-item.active {
-      display: block;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 36px;
+      align-items: center;
     }
     .hero-badge {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.2);
+      background: rgba(212, 175, 55, 0.2);
+      color: #F6E08E;
       padding: 6px 16px;
       border-radius: 25px;
       font-size: 0.9rem;
       font-weight: 600;
       margin-bottom: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      border: 1px solid rgba(212, 175, 55, 0.5);
     }
-    .hero-slider h1, .hero-slider h2 {
-      font-size: clamp(1.85rem, 4vw, 2.9rem);
+    .hero-section h1 {
+      font-size: clamp(1.9rem, 3.8vw, 2.8rem);
       margin-bottom: 12px;
       line-height: 1.3;
     }
-    .hero-slider p {
-      max-width: 740px;
-      margin: 0 auto 24px;
-      font-size: 1.08rem;
-      opacity: 0.95;
+    .hero-slogan {
+      font-size: 1.15rem;
+      color: #F6E08E;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .hero-section p {
+      font-size: 1.05rem;
+      opacity: 0.92;
+      margin-bottom: 24px;
     }
     .hero-actions {
       display: flex;
-      gap: 14px;
-      justify-content: center;
+      gap: 12px;
       flex-wrap: wrap;
     }
-    .hero-actions .btn-white {
-      background: #FFF;
-      color: #BF360C;
+    .btn-gold {
+      background: #D4AF37;
+      color: #2D0A14;
+      font-weight: 700;
     }
-    .hero-actions .btn-white:hover {
-      background: #FFF5E6;
+    .btn-gold:hover {
+      background: #E5C454;
+      transform: translateY(-2px);
     }
-    .slider-dots {
-      display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 26px;
+    .hero-photo-wrap {
+      text-align: center;
     }
-    .dot {
-      width: 11px;
-      height: 11px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.45);
-      cursor: pointer;
-      border: none;
-    }
-    .dot.active {
-      background: #FFF;
-      width: 26px;
-      border-radius: 10px;
+    .hero-photo {
+      width: 100%;
+      max-width: 340px;
+      aspect-ratio: 4 / 4;
+      object-fit: cover;
+      object-position: top center;
+      border-radius: 20px;
+      border: 4px solid #D4AF37;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      margin: 0 auto;
     }
 
-    /* ---------- Cards & Grids ---------- */
+    /* ---------- અલગ-અલગ ભાગ માટે અલગ કલર થીમ ---------- */
+    .sec-schedule { background: #FAF7F2; }
+    .sec-goals    { background: #EEF2F7; }   /* સોફ્ટ રોયલ બ્લુ ટિન્ટ */
+    .sec-youth    { background: #EDF6F0; }   /* સોફ્ટ એમરાલ્ડ ગ્રીન ટિન્ટ */
+    .sec-life     { background: #FFFFFF; }
+    .sec-youtube  { background: #FBF4F6; }   /* સોફ્ટ રોઝ-મરૂન ટિન્ટ */
+
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -131,53 +111,58 @@
     }
     .grid-2 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 26px;
       align-items: center;
     }
+
     .card {
-      background: #FFF;
+      background: #FFFFFF;
       border-radius: var(--radius);
       padding: 24px;
       box-shadow: var(--shadow);
       border-top: 4px solid var(--primary);
       transition: var(--transition);
     }
-    .card:hover {
-      transform: translateY(-4px);
-    }
-    .card h3 {
-      color: var(--primary);
-      margin-bottom: 10px;
-      font-size: 1.2rem;
-    }
+    .card:hover { transform: translateY(-4px); }
+    .card h3 { color: var(--primary); margin-bottom: 10px; font-size: 1.2rem; }
 
-    /* ---------- Quote Banner ---------- */
+    .card-navy { border-top-color: #1E2A4A; }
+    .card-navy h3 { color: #1E2A4A; }
+
+    .card-emerald { border-top-color: #14532D; }
+    .card-emerald h3 { color: #14532D; }
+
+    .card-gold { border-top-color: #B8860B; }
+    .card-gold h3 { color: #8A6508; }
+
+    /* ---------- સુવિચાર બેનર ---------- */
     .quote-banner {
-      background: linear-gradient(135deg, #2C1E16, #4A2E1B);
+      background: linear-gradient(135deg, #1E2A4A 0%, #0F172A 100%);
       color: #FFF;
       text-align: center;
-      padding: 46px 20px;
+      padding: 48px 20px;
     }
     .quote-banner blockquote {
-      font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+      font-size: clamp(1.2rem, 2.5vw, 1.65rem);
       font-weight: 600;
-      color: var(--accent);
-      max-width: 780px;
+      color: #F6E08E;
+      max-width: 800px;
       margin: 0 auto 12px;
       line-height: 1.6;
     }
 
-    /* ---------- YouTube Box ---------- */
+    /* ---------- YouTube બોક્સ ---------- */
     .yt-box {
-      background: var(--bg-soft);
-      border: 1px solid #F0DFC2;
+      background: #FFFFFF;
+      border: 2px solid #E5CFD5;
       border-radius: var(--radius);
       padding: 36px 24px;
       text-align: center;
+      box-shadow: var(--shadow);
     }
     .yt-btn {
-      background: #FF0000;
+      background: #C62828;
       color: #FFF;
       display: inline-block;
       padding: 12px 26px;
@@ -185,77 +170,79 @@
       font-weight: 700;
       transition: var(--transition);
     }
-    .yt-btn:hover {
-      background: #CC0000;
-      transform: translateY(-2px);
+    .yt-btn:hover { background: #9B1C1C; transform: translateY(-2px); }
+
+    /* ---------- ટેમ્પરરી ગોલ્ડન લોગો ---------- */
+    .temp-logo {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 850px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: center; }
+      .hero-actions { justify-content: center; }
+      .hero-photo { max-width: 260px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Bar -->
-  <div class="top-bar">
+  <!-- ટોપ બાર -->
+  <div class="top-bar" style="background:#2D0A14; color:#F6E08E;">
     ॐ રામ ગુરુ રામ અલખ નિરંજન રામ &nbsp;|&nbsp; "આત્મા એજ પરમાત્મા"
   </div>
 
-  <!-- Navbar -->
+  <!-- નેવિગેશન બાર -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="index.html" class="brand">
-        <img src="assets/images/logo/logo.png" alt="શ્રી રામજીબાપા" onerror="this.style.display='none'">
+      <a href="index.html" class="brand" style="color:#5D1426;">
+        <!-- ટેમ્પરરી SVG લોગો -->
+        <svg class="temp-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="શ્રી રામજીબાપા લોગો">
+          <circle cx="50" cy="50" r="46" fill="#5D1426" stroke="#D4AF37" stroke-width="5"/>
+          <circle cx="50" cy="50" r="37" fill="none" stroke="#F6E08E" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <text x="50" y="61" text-anchor="middle" fill="#F6E08E" font-size="38" font-weight="bold" font-family="Noto Sans Gujarati, serif">ॐ</text>
+        </svg>
         <span>શ્રી રામજીબાપા - ધોલવાણી</span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="મેનુ ખોલો" style="color:#5D1426;">☰</button>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html" class="active">હોમ</a></li>
         <li><a href="pages/life-story.html">જીવન ચરિત્ર</a></li>
         <li><a href="pages/melavada.html">મેળાવડા</a></li>
         <li><a href="pages/gallery.html">ફોટો ગેલેરી</a></li>
-        <li><a href="pages/pdf-library.html">PDF સંગ્રહ</a></li>
+        <li><a href="pages/pdf-library.html">ભજન પુસ્તિકા</a></li>
         <li><a href="pages/quotes.html">સુવિચારો</a></li>
         <li><a href="pages/contact.html">સંપર્ક</a></li>
-        <li><a href="pages/submit-photo.html" class="btn-nav">+ ફોટો મોકલો</a></li>
+        <li><a href="pages/submit-photo.html" class="btn-nav" style="background:#5D1426;">+ ફોટો મોકલો</a></li>
       </ul>
     </div>
   </header>
 
-  <!-- 1. Hero / Dynamic Upcoming Event Slider -->
-  <section class="hero-slider" id="upcomingSlider">
-    <div class="container">
-      <!-- Slide 1 -->
-      <div class="slide-item active">
-        <span class="hero-badge">ધોલવાણી ધામ • સત્સંગ અને સેવા</span>
+  <!-- ૧. હીરો સેક્શન (ફોટો અને મુખ્ય સંદેશ) -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">ધોલવાણી ધામ • સત્સંગ, સેવા અને સંસ્કાર</span>
         <h1>પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</h1>
-        <p>સત્ય, સેવા અને સત્સંગના માર્ગે આવનારી પેઢીને પ્રેરણા આપતું પવિત્ર ધામ. અહીં મેળાવડા, ભજન PDF, YouTube સત્સંગ અને HD ફોટો ગેલેરી એક જ જગ્યાએ.</p>
+        <div class="hero-slogan">"આત્મા એજ પરમાત્મા — સત્ય, સેવા અને વ્યસનમુક્તિનો માર્ગ"</div>
+        <p>આવનારી યુવા પેઢી સન્માર્ગે ચાલે, માતા-પિતા અને સમાજની સેવા કરે તથા સત્સંગના અજવાળાથી જીવનને શાંતિમય બનાવે તેવો આપણો સહિયારો સંકલ્પ.</p>
         <div class="hero-actions">
-          <a href="pages/melavada.html" class="btn btn-white">આગામી મેળાવડા જુઓ</a>
-          <a href="pages/gallery.html" class="btn btn-outline" style="color:#FFF; border-color:#FFF;">HD ફોટો ગેલેરી</a>
+          <a href="pages/melavada.html" class="btn btn-gold">આગામી મેળાવડા જુઓ</a>
+          <a href="pages/gallery.html" class="btn btn-outline" style="color:#FFF; border-color:#F6E08E;">ફોટો ગેલેરી જુઓ</a>
         </div>
       </div>
 
-      <!-- Slide 2 (Upcoming Poonam Bhajan) -->
-      <div class="slide-item">
-        <span class="hero-badge">આગામી વિશેષ સત્સંગ</span>
-        <h2>પૂનમ ભજન અને સત્સંગ</h2>
-        <p>દર પૂનમે રાત્રે ૮:૩૦ થી ૧૧:૦૦ વાગ્યા સુધી — રામ રામ રોડ, ધોલવાણી, તા. ભિલોડા, જિ. અરવલ્લી.</p>
-        <div class="hero-actions">
-          <a href="pages/contact.html" class="btn btn-white">સરનામું અને મેપ જુઓ</a>
-          <a href="pages/submit-photo.html" class="btn btn-outline" style="color:#FFF; border-color:#FFF;">તમારો ફોટો મોકલો</a>
-        </div>
-      </div>
-
-      <!-- Slider Dots -->
-      <div class="slider-dots">
-        <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
-        <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+      <div class="hero-photo-wrap">
+        <img src="assets/images/hero/ramjibapa.jpeg" alt="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી" class="hero-photo" onerror="this.src='ramjibapa.jpeg'">
       </div>
     </div>
   </section>
 
-  <!-- 2. Regular Satsang Schedule -->
-  <section class="section">
+  <!-- ૨. નિયમિત સત્સંગ સમયપત્રક -->
+  <section class="section sec-schedule">
     <div class="container">
       <div class="section-title">
         <h2>નિયમિત સત્સંગ સમયપત્રક</h2>
@@ -265,114 +252,165 @@
       <div class="grid-3">
         <div class="card">
           <h3>🌕 પૂનમ ભજન અને સત્સંગ</h3>
-          <p>દર પૂનમે રાત્રે <strong>૮:૩૦ થી ૧૧:૦૦</strong> વાગ્યા સુધી વિશેષ ભજન અને સત્સંગ.</p>
+          <p>દર પૂનમે રાત્રે <strong>૮:૩૦ થી ૧૧:૦૦</strong> વાગ્યા સુધી વિશેષ ભજન અને સત્સંગનું આયોજન.</p>
         </div>
-        <div class="card">
+        <div class="card card-navy">
           <h3>🙏 ગુરુવાર સત્સંગ</h3>
           <p>દર ગુરુવારે સવારે <strong>૮:૦૦ થી ૧૦:૦૦</strong> અને રાત્રે <strong>૮:૩૦ થી ૧૦:૦૦</strong> વાગ્યા સુધી.</p>
         </div>
-        <div class="card">
-          <h3>🩸 સેવા અને મેળાવડા</h3>
-          <p>સત્સંગ મેળાવડા, અખાત્રીજ, જન્મોત્સવ અને રક્તતુલા જેવા સામાજિક સેવા કાર્યો.</p>
+        <div class="card card-emerald">
+          <h3>🩸 રક્તતુલા અને સેવા</h3>
+          <p>સત્સંગ મેળાવડા, અખાત્રીજ, જન્મોત્સવ અને રક્તદાન કેમ્પ જેવા સામાજિક સેવા કાર્યો.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 3. 3x3 Inch Marquee Section (Admin Approved Photos) -->
-  <section class="marquee-section">
+  <!-- ૩. અમારા ધ્યેય અને પ્રવૃત્તિઓ -->
+  <section class="section sec-goals">
+    <div class="container">
+      <div class="section-title">
+        <h2 style="color:#1E2A4A;">અમારા ધ્યેય અને પ્રવૃત્તિઓ</h2>
+        <p>ધર્મ, સેવા અને સામાજિક એકતા દ્વારા સુંદર સમાજનું નિર્માણ</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-navy">
+          <h3>🌿 વ્યસનમુક્ત સમાજ</h3>
+          <p>યુવાનો અને પરિવારોને વ્યસનથી દૂર રાખી સ્વસ્થ, સંસ્કારી અને શાંતિપૂર્ણ જીવન તરફ પ્રેરિત કરવા.</p>
+        </div>
+        <div class="card card-gold">
+          <h3>🤝 માનવસેવા અને એકતા</h3>
+          <p>રક્તતુલા, જરૂરિયાતમંદ પરિવારોને સહાય અને ગામડે-ગામડે સત્સંગ મેળાવડા દ્વારા ભાઈચારો વધારવો.</p>
+        </div>
+        <div class="card">
+          <h3>📚 સંસ્કાર અને શિક્ષણ</h3>
+          <p>આવનારી પેઢીમાં માતા-પિતા પ્રત્યે આદર, સત્યનિષ્ઠા અને શિક્ષણ પ્રત્યે જાગૃતિ લાવવી.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ૪. યુવા પેઢી માટે સંકલ્પ -->
+  <section class="section sec-youth">
+    <div class="container">
+      <div class="section-title">
+        <h2 style="color:#14532D;">યુવા પેઢી માટે આજનો સંકલ્પ</h2>
+        <p>આવો, આપણે સૌ પૂજ્ય બાપાના ચરણોમાં આ પવિત્ર સંકલ્પો લઈએ</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card card-emerald">
+          <h3>૧. સત્ય અને પ્રામાણિકતા</h3>
+          <p>જીવનના દરેક પગલે સત્ય, મહેનત અને પ્રામાણિકતાનો માર્ગ અપનાવીશું.</p>
+        </div>
+        <div class="card card-emerald">
+          <h3>૨. માતા-પિતાની સેવા</h3>
+          <p>ઘરના વડીલો અને માતા-પિતાનું સન્માન અને સેવા એ જ અમારી સાચી ભક્તિ રહેશે.</p>
+        </div>
+        <div class="card card-emerald">
+          <h3>૩. વ્યસનથી મુક્તિ</h3>
+          <p>હું અને મારા મિત્રો દરેક પ્રકારના વ્યસનથી દૂર રહી સત્સંગના માર્ગે ચાલીશું.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ૫. ભક્તો દ્વારા શેર કરેલા ફોટા (3×3 સ્ક્રોલર) -->
+  <section class="marquee-section" style="background:#F3EDE2; border-color:#DFD4BE;">
     <div class="section-title">
       <h2>ભક્તો દ્વારા શેર કરેલા પવિત્ર ફોટા</h2>
-      <p>એડમિન દ્વારા અપ્રુવ થયેલા ફોટા અહીં સતત ચાલતા રહે છે (3×3 ઇંચ સ્ક્રોલર)</p>
+      <p>એડમિન દ્વારા મંજૂર થયેલા ફોટા અહીં સતત ચાલતા રહે છે</p>
     </div>
 
     <div class="marquee-wrapper">
       <div class="marquee-track" id="marqueeTrack">
         <div class="marquee-item">
-          <img src="assets/images/gallery/sample-1.jpg" alt="ધોલવાણી સત્સંગ" onerror="this.src='https://via.placeholder.com/260x260/E65100/FFFFFF?text=Ramjibapa+Dholvani'">
+          <img src="assets/images/hero/ramjibapa.jpeg" alt="પરમ પૂજ્યશ્રી રામજીબાપા" onerror="this.src='ramjibapa.jpeg'">
+          <div class="marquee-caption">પરમ પૂજ્યશ્રી રામજીબાપા</div>
+        </div>
+        <div class="marquee-item">
+          <img src="assets/images/gallery/sample-1.jpg" alt="ધોલવાણી ધામ" onerror="this.src='https://via.placeholder.com/260x260/5D1426/F6E08E?text=ધોલવાણી+ધામ'">
           <div class="marquee-caption">ધોલવાણી ધામ</div>
         </div>
         <div class="marquee-item">
-          <img src="assets/images/gallery/sample-2.jpg" alt="સત્સંગ મેળાવડો" onerror="this.src='https://via.placeholder.com/260x260/BF360C/FFFFFF?text=Satsang+Melavado'">
+          <img src="assets/images/gallery/sample-2.jpg" alt="સત્સંગ મેળાવડો" onerror="this.src='https://via.placeholder.com/260x260/1E2A4A/F6E08E?text=સત્સંગ+મેળાવડો'">
           <div class="marquee-caption">સત્સંગ મેળાવડો</div>
         </div>
         <div class="marquee-item">
-          <img src="assets/images/gallery/sample-3.jpg" alt="પૂનમ ભજન" onerror="this.src='https://via.placeholder.com/260x260/FF8F00/FFFFFF?text=Poonam+Bhajan'">
+          <img src="assets/images/gallery/sample-3.jpg" alt="પૂનમ ભજન" onerror="this.src='https://via.placeholder.com/260x260/14532D/F6E08E?text=પૂનમ+ભજન'">
           <div class="marquee-caption">પૂનમ ભજન</div>
-        </div>
-        <div class="marquee-item">
-          <img src="assets/images/gallery/sample-4.jpg" alt="સેવા કાર્ય" onerror="this.src='https://via.placeholder.com/260x260/D4AF37/FFFFFF?text=Seva+Karya'">
-          <div class="marquee-caption">સેવા કાર્ય</div>
         </div>
       </div>
     </div>
 
     <div style="text-align:center; margin-top:24px;">
-      <a href="pages/submit-photo.html" class="btn btn-primary">+ તમારો ફોટો અહીં મૂકવા મોકલો</a>
+      <a href="pages/submit-photo.html" class="btn btn-primary" style="background:#5D1426;">+ તમારો ફોટો અહીં મૂકવા મોકલો</a>
     </div>
   </section>
 
-  <!-- 4. Life Story & Highlights -->
-  <section class="section" style="background:#FFF;">
+  <!-- ૬. જીવન ઝલક અને ભજન પુસ્તિકા -->
+  <section class="section sec-life">
     <div class="container grid-2">
       <div>
-        <h2 style="color:var(--primary); font-size:1.8rem; margin-bottom:12px;">પરમ પૂજ્યશ્રી રામજીબાપાનો સંદેશ</h2>
-        <p style="margin-bottom:14px; font-size:1.02rem;">
-          અરવલ્લી જિલ્લાના ધોલવાણી ગામે આવેલું આ પવિત્ર ધામ સાદગી, સત્ય અને માનવસેવાનો સંદેશ ફેલાવે છે. આવનારી યુવા પેઢી સન્માર્ગે ચાલે, વ્યસનમુક્ત બને અને દરેક જીવમાં ઈશ્વરનો વાસ જુએ — એ જ અમારો ઉદ્દેશ્ય છે.
+        <h2 style="color:#5D1426; font-size:1.85rem; margin-bottom:12px;">પરમ પૂજ્યશ્રી રામજીબાપાનો સંદેશ</h2>
+        <p style="margin-bottom:16px; font-size:1.02rem;">
+          અરવલ્લી જિલ્લાના ધોલવાણી ગામે આવેલું આ પવિત્ર ધામ સાદગી, સત્ય અને માનવસેવાનો સંદેશ ફેલાવે છે. બાપાનું જીવન ચરિત્ર અને પ્રેરણાદાયી પ્રસંગો આવનારી પેઢી માટે દીવાદાંડી સમાન છે.
         </p>
-        <a href="pages/life-story.html" class="btn btn-outline">જીવન ચરિત્ર અને પ્રસંગો વાંચો</a>
+        <a href="pages/life-story.html" class="btn btn-outline" style="color:#5D1426; border-color:#5D1426;">જીવન ચરિત્ર અને પ્રસંગો વાંચો</a>
       </div>
-      <div class="card" style="background:var(--bg-soft); border-top:4px solid var(--accent);">
-        <h3>📚 ભજન સંગ્રહ અને PDF પત્રિકા</h3>
-        <p style="margin-bottom:14px;">પૂનમ ભજન, ગુરુવાર સત્સંગના ભજનો અને મેળાવડાની આમંત્રણ પત્રિકાઓ PDF સ્વરૂપે અહીંથી ડાઉનલોડ કરો.</p>
-        <a href="pages/pdf-library.html" class="btn btn-primary">PDF સંગ્રહ ખોલો</a>
+
+      <div class="card card-gold" style="background:#FAF7F2;">
+        <h3>📖 ભજન સંગ્રહ અને આમંત્રણ પત્રિકા</h3>
+        <p style="margin-bottom:14px;">પૂનમ ભજન, ગુરુવાર સત્સંગના ભજનો અને મેળાવડાની પત્રિકાઓ અહીંથી સરળતાથી વાંચો અને ડાઉનલોડ કરો.</p>
+        <a href="pages/pdf-library.html" class="btn btn-primary" style="background:#8A6508;">ભજન પુસ્તિકા ખોલો</a>
       </div>
     </div>
   </section>
 
-  <!-- 5. Inspirational Quote Banner -->
+  <!-- ૭. સુવિચાર બેનર -->
   <section class="quote-banner">
     <div class="container">
-      <blockquote>"આત્મા એ જ પરમાત્મા છે; દરેક જીવમાં ઈશ્વરનો વાસ જુઓ અને કોઈને દુઃખ ન આપો."</blockquote>
+      <blockquote>"સાચી ભક્તિ માત્ર મંદિરમાં નહીં, પરંતુ માતા-પિતાની સેવા, સત્ય અને દરેક જીવ પ્રત્યેની દયામાં રહેલી છે."</blockquote>
       <p style="opacity:0.9;">— પરમ પૂજ્યશ્રી રામજીબાપા (ધોલવાણી)</p>
     </div>
   </section>
 
-  <!-- 6. YouTube Channel Section -->
-  <section class="section">
+  <!-- ૮. યુટ્યુબ વિડિયો સત્સંગ સેક્શન -->
+  <section class="section sec-youtube">
     <div class="container">
       <div class="section-title">
-        <h2>Shree Mad Ramjibapa — YouTube સત્સંગ</h2>
-        <p>ધોલવાણીના તાજા સત્સંગ, પૂનમ ભજન અને મેળાવડાના વિડિયો (411+ વિડિયો)</p>
+        <h2>સત્સંગ અને ભજન વિડિયો</h2>
+        <p>ધોલવાણીના તાજા સત્સંગ, પૂનમ ભજન અને મેળાવડાના વિડિયો ઘરે બેઠા જુઓ</p>
       </div>
 
       <div class="yt-box">
-        <h3 style="color:var(--primary); margin-bottom:8px; font-size:1.35rem;">@ShreeMadRamjibapa</h3>
-        <p style="color:var(--text-muted); margin-bottom:20px;">નવા વિડિયો અને લાઇવ સત્સંગ માટે ઓફિશિયલ YouTube ચેનલને સબ્સ્ક્રાઇબ કરો.</p>
+        <h3 style="color:#5D1426; margin-bottom:8px; font-size:1.35rem;">શ્રીમદ રામજીબાપા — ઓફિશિયલ વિડિયો ચેનલ</h3>
+        <p style="color:var(--text-muted); margin-bottom:20px;">૪૧૧+ થી વધુ સત્સંગ અને ભજન વિડિયો જોવા તથા નવા વિડિયોની સૂચના મેળવવા ચેનલ સાથે જોડાઓ.</p>
         <a href="https://www.youtube.com/c/shreemadramjibapa/videos" target="_blank" rel="noopener noreferrer" class="yt-btn">
-          ▶ બધા YouTube વિડિયો જુઓ
+          ▶ બધા સત્સંગ વિડિયો જુઓ
         </a>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
-  <footer class="footer">
+  <!-- ફૂટર -->
+  <footer class="footer" style="background:#1B1216;">
     <div class="container">
       <div class="footer-grid">
         <div>
           <h3>શ્રી રામજીબાપા - ધોલવાણી</h3>
-          <p>રામ રામ રોડ, મુ.પો. ધોલવાણી,<br>તા. ભિલોડા, જિ. અરવલ્લી, ગુજરાત - 383245</p>
-          <p style="margin-top:10px;">સંપર્ક: <strong><a href="tel:+918511664426" style="color:var(--accent);">+91 85116 64426</a></strong></p>
+          <p>રામ રામ રોડ, મુ.પો. ધોલવાણી,<br>તા. ભિલોડા, જિ. અરવલ્લી, ગુજરાત - ૩૮૩૨૪૫</p>
+          <p style="margin-top:10px;">સંપર્ક: <strong><a href="tel:+918511664426" style="color:#F6E08E;">+૯૧ ૮૫૧૧૬ ૬૪૪૨૬</a></strong></p>
         </div>
 
         <div>
-          <h3>મુખ્ય લિંક્સ</h3>
+          <h3>મુખ્ય વિભાગો</h3>
           <ul>
             <li><a href="pages/life-story.html">જીવન ચરિત્ર</a></li>
             <li><a href="pages/melavada.html">આગામી મેળાવડા</a></li>
-            <li><a href="pages/gallery.html">HD ફોટો ગેલેરી</a></li>
-            <li><a href="pages/pdf-library.html">PDF સંગ્રહ</a></li>
+            <li><a href="pages/gallery.html">ફોટો ગેલેરી</a></li>
+            <li><a href="pages/pdf-library.html">ભજન પુસ્તિકા</a></li>
             <li><a href="pages/quotes.html">સુવિચારો</a></li>
           </ul>
         </div>
@@ -380,44 +418,21 @@
         <div>
           <h3>માહિતી અને નિયમો</h3>
           <ul>
-            <li><a href="pages/about-us.html">અમારા વિશે (About Us)</a></li>
-            <li><a href="pages/privacy-policy.html">પ્રાઇવસી પોલિસી</a></li>
+            <li><a href="pages/about-us.html">અમારા વિશે</a></li>
+            <li><a href="pages/privacy-policy.html">ગોપનીયતા નીતિ</a></li>
             <li><a href="pages/rules-regulations.html">નિયમો અને શરતો</a></li>
-            <li><a href="pages/contact.html">સંપર્ક અને મેપ</a></li>
-            <li><a href="pages/admin.html">એડમિન લોગિન</a></li>
+            <li><a href="pages/contact.html">સંપર્ક અને નકશો</a></li>
+            <li><a href="pages/admin.html">સંચાલક લોગિન</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        © 2026 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી | સર્વ હક્કો અનામત.
+        © 2027 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી | સર્વ હક્કો અનામત.
       </div>
     </div>
   </footer>
 
   <script src="assets/js/main.js"></script>
-  <script>
-    // Auto Hero Slider Logic
-    (function () {
-      const slides = document.querySelectorAll(".slide-item");
-      const dots = document.querySelectorAll(".dot");
-      if (slides.length <= 1) return;
-
-      let current = 0;
-      const showSlide = (idx) => {
-        slides.forEach((s, i) => s.classList.toggle("active", i === idx));
-        dots.forEach((d, i) => d.classList.toggle("active", i === idx));
-        current = idx;
-      };
-
-      dots.forEach((dot, i) => {
-        dot.addEventListener("click", () => showSlide(i));
-      });
-
-      setInterval(() => {
-        showSlide((current + 1) % slides.length);
-      }, 5000);
-    })();
-  </script>
 </body>
 </html>
