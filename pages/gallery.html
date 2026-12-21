@@ -3,165 +3,197 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- સિક્યોરિટી મેટા હેડર્સ -->
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
   <title>HD ફોટો ગેલેરી | પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</title>
-  <meta name="description" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણીના સત્સંગ, મેળાવડા, પૂનમ ભજન અને સેવા કાર્યોની HD ફોટો ગેલેરી. ફોટા ડાઉનલોડ કરો અને Facebook, Instagram, WhatsApp પર શેર કરો.">
+  <meta name="description" content="પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી ના પવિત્ર ફોટા. ક્લિક કરીને HD માં જુઓ, ડાઉનલોડ કરો અને WhatsApp / Facebook / Instagram પર શેર કરો.">
 
-  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <style>
+    :root {
+      --primary: #5D1426;
+      --navy: #1E2A4A;
+      --gold: #D4AF37;
+      --gold-light: #F6E08E;
+      --bg-dark: #14100E;
+      --card-dark: #221B18;
+      --text-light: #F5F5F5;
+      --text-muted: #B8ABA4;
+      --radius: 14px;
+      --transition: all 0.3s ease;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      background-color: #181412; /* HD ફોટા ઉભરીને આવે તે માટે ડાર્ક ગેલેરી થીમ */
-      color: #F5F5F5;
+      font-family: 'Noto Sans Gujarati', sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
     }
-    .gallery-header {
-      text-align: center;
-      padding: 45px 0 25px;
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container { width: 92%; max-width: 1220px; margin: 0 auto; }
+
+    /* ---------- મેનુબાર (સફેદ પ્રીમિયમ) ---------- */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: #FFFFFF;
+      color: #1F2937;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+      border-bottom: 2px solid #EFE4CC;
     }
-    .gallery-header h1 {
-      color: var(--accent);
-      font-size: 2rem;
-      margin-bottom: 8px;
+    .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; gap: 16px; }
+    .brand { font-weight: 800; font-size: 1.15rem; color: var(--primary); white-space: nowrap; }
+    .nav-links { display: flex; list-style: none; align-items: center; gap: 6px; }
+    .nav-links a { padding: 8px 12px; border-radius: 8px; font-weight: 600; font-size: 0.92rem; white-space: nowrap; transition: var(--transition); }
+    .nav-links a:hover, .nav-links a.active { color: var(--primary); background: #F5ECD7; }
+    .btn-nav {
+      background: var(--primary);
+      color: var(--gold-light) !important;
+      border-radius: 25px !important;
+      border: 1.5px solid var(--gold);
+      padding: 8px 16px !important;
     }
-    .gallery-header p {
-      color: #CCCCCC;
-    }
-    .filter-bar {
-      display: flex;
-      justify-content: center;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-bottom: 30px;
-    }
+    .menu-toggle { display: none; background: none; border: none; font-size: 1.6rem; color: var(--primary); cursor: pointer; }
+
+    /* ---------- પેજ હેડર & ફિલ્ટર બટન્સ ---------- */
+    .gallery-hero { text-align: center; padding: 48px 0 28px; }
+    .gallery-hero h1 { font-size: clamp(1.9rem, 3.8vw, 2.6rem); color: var(--gold); margin-bottom: 10px; }
+    .gallery-hero p { color: #E2D9D3; font-size: 1rem; max-width: 700px; margin: 0 auto 24px; }
+
+    .filter-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
     .filter-btn {
-      padding: 8px 18px;
-      border-radius: 25px;
-      border: 1px solid var(--accent);
       background: transparent;
-      color: var(--accent);
+      color: var(--gold-light);
+      border: 1.5px solid var(--gold);
+      padding: 7px 18px;
+      border-radius: 25px;
       font-weight: 600;
+      font-size: 0.9rem;
       cursor: pointer;
+      font-family: inherit;
       transition: var(--transition);
     }
-    .filter-btn.active,
-    .filter-btn:hover {
-      background: var(--accent);
-      color: #181412;
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--gold);
+      color: #1A120E;
     }
+
+    /* ---------- ગેલેરી ગ્રીડ ---------- */
+    .gallery-section { padding: 20px 0 60px; }
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 20px;
-      padding-bottom: 50px;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 22px;
     }
-    .gallery-card {
-      background: #241F1C;
-      border-radius: 12px;
+    .g-card {
+      background: var(--card-dark);
+      border-radius: var(--radius);
       overflow: hidden;
-      border: 1px solid #3A312B;
-      cursor: pointer;
+      border: 1px solid #3A2F2A;
       transition: var(--transition);
+      display: flex;
+      flex-direction: column;
     }
-    .gallery-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-    .gallery-card img {
+    .g-card:hover { transform: translateY(-5px); border-color: var(--gold); box-shadow: 0 10px 26px rgba(212, 175, 55, 0.15); }
+    .g-img-box {
       width: 100%;
-      height: 240px;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      cursor: pointer;
+      background: #0F0C0A;
+    }
+    .g-img-box img {
+      width: 100%;
+      height: 100%;
       object-fit: cover;
+      object-position: top center;
+      transition: transform 0.35s ease;
     }
-    .gallery-card-info {
-      padding: 12px 14px;
-    }
-    .gallery-card-info h3 {
-      font-size: 1rem;
+    .g-card:hover .g-img-box img { transform: scale(1.06); }
+    .g-body { padding: 14px; }
+    .g-title { font-weight: 700; font-size: 0.96rem; color: #FFFFFF; margin-bottom: 4px; }
+    .g-cat { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 10px; }
+    .g-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+    .g-btn {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 14px;
       color: #FFF;
-      margin-bottom: 4px;
+      border: none;
+      cursor: pointer;
     }
-    .gallery-card-info span {
-      font-size: 0.85rem;
-      color: #BBBBBB;
-    }
+    .g-dl { background: var(--navy); }
+    .g-wa { background: #1E8449; }
+    .g-fb { background: #1877F2; }
+    .g-ig { background: #C13584; }
 
-    /* ---------- HD Lightbox Modal ---------- */
+    /* ---------- HD Lightbox મોડલ ---------- */
     .lightbox {
       display: none;
       position: fixed;
       inset: 0;
       background: rgba(0, 0, 0, 0.94);
-      z-index: 2000;
-      justify-content: center;
+      z-index: 3000;
       align-items: center;
-      flex-direction: column;
+      justify-content: center;
       padding: 20px;
     }
-    .lightbox.open {
-      display: flex;
-    }
-    .lightbox-close {
-      position: absolute;
-      top: 18px;
-      right: 24px;
-      font-size: 2.2rem;
-      color: #FFF;
-      background: none;
-      border: none;
-      cursor: pointer;
-    }
-    .lightbox-img {
-      max-width: 92vw;
-      max-height: 70vh;
-      border-radius: 10px;
-      border: 2px solid var(--accent);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
-    }
-    .lightbox-title {
-      color: #FFF;
-      margin-top: 14px;
-      font-size: 1.15rem;
-      text-align: center;
-    }
-    .lightbox-actions {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      justify-content: center;
-      margin-top: 16px;
-    }
-    .action-btn {
-      padding: 9px 16px;
+    .lightbox.open { display: flex; }
+    .lb-content { position: relative; max-width: 900px; width: 100%; text-align: center; }
+    .lb-content img { max-height: 74vh; margin: 0 auto 14px; border-radius: 12px; border: 3px solid var(--gold); }
+    .lb-close { position: absolute; top: -42px; right: 0; background: none; border: none; color: #FFF; font-size: 2.2rem; cursor: pointer; }
+    .lb-title { color: var(--gold-light); font-weight: 700; margin-bottom: 14px; font-size: 1.05rem; }
+    .lb-actions { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .lb-btn {
+      padding: 9px 18px;
       border-radius: 25px;
-      border: none;
-      font-weight: 600;
-      font-size: 0.9rem;
-      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.88rem;
       color: #FFF;
-      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
     }
-    .btn-dl { background: #2E7D32; }
-    .btn-fb { background: #1877F2; }
-    .btn-wa { background: #25D366; }
-    .btn-ig { background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF); }
+
+    /* ---------- ફૂટર ---------- */
+    .footer-bottom {
+      background: #0B0807;
+      border-top: 2px solid rgba(212, 175, 55, 0.35);
+      padding: 20px 0;
+      text-align: center;
+      font-size: 0.88rem;
+      color: #B0B0B0;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: block; }
+    }
   </style>
 </head>
 <body>
 
-  <!-- Navbar -->
+  <!-- મેનુબાર -->
   <header class="navbar">
     <div class="container nav-container">
-      <a href="../index.html" class="brand">
-        <img src="../assets/images/logo/logo.png" alt="શ્રી રામજીબાપા" onerror="this.style.display='none'">
-        <span>શ્રી રામજીબાપા - ધોલવાણી</span>
-      </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
-      <ul class="nav-links" id="navLinks">
+      <a href="../index.html" class="brand">શ્રી રામજીબાપા - ધોલવાણી</a>
+      <button class="menu-toggle" onclick="location.href='../index.html'" aria-label="હોમ">🏠</button>
+      <ul class="nav-links">
         <li><a href="../index.html">હોમ</a></li>
         <li><a href="life-story.html">જીવન ચરિત્ર</a></li>
         <li><a href="melavada.html">મેળાવડા</a></li>
         <li><a href="gallery.html" class="active">ફોટો ગેલેરી</a></li>
-        <li><a href="pdf-library.html">PDF સંગ્રહ</a></li>
+        <li><a href="pdf-library.html">ભજન પુસ્તિકા</a></li>
         <li><a href="quotes.html">સુવિચારો</a></li>
         <li><a href="contact.html">સંપર્ક</a></li>
         <li><a href="submit-photo.html" class="btn-nav">+ ફોટો મોકલો</a></li>
@@ -169,91 +201,122 @@
     </div>
   </header>
 
-  <main class="container">
-    <div class="gallery-header">
+  <!-- હેડર & ફિલ્ટર બટન્સ -->
+  <section class="gallery-hero">
+    <div class="container">
       <h1>HD ફોટો ગેલેરી</h1>
       <p>કોઈપણ ફોટા પર ક્લિક કરીને HD માં જુઓ, ડાઉનલોડ કરો અને Facebook / Instagram / WhatsApp પર શેર કરો.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterPhotos('all', this)">બધા ફોટા</button>
+        <button class="filter-btn" onclick="filterPhotos('સત્સંગ', this)">સત્સંગ</button>
+        <button class="filter-btn" onclick="filterPhotos('મેળાવડા', this)">મેળાવડા</button>
+        <button class="filter-btn" onclick="filterPhotos('સેવા કાર્યો', this)">સેવા કાર્યો</button>
+        <button class="filter-btn" onclick="filterPhotos('ભક્તો દ્વારા', this)">ભક્તો દ્વારા</button>
+      </div>
     </div>
+  </section>
 
-    <!-- Category Filters -->
-    <div class="filter-bar">
-      <button class="filter-btn active" data-filter="all">બધા ફોટા</button>
-      <button class="filter-btn" data-filter="satsang">સત્સંગ</button>
-      <button class="filter-btn" data-filter="melavada">મેળાવડા</button>
-      <button class="filter-btn" data-filter="seva">સેવા કાર્યો</button>
-      <button class="filter-btn" data-filter="bhakt">ભક્તો દ્વારા</button>
-    </div>
-
-    <!-- Gallery Grid -->
-    <div class="gallery-grid" id="galleryGrid">
-      <div class="gallery-card" data-category="satsang" data-title="ધોલવાણી ધામ સત્સંગ">
-        <img src="../assets/images/gallery/sample-1.jpg" alt="ધોલવાણી ધામ સત્સંગ" onerror="this.src='https://via.placeholder.com/600x600/E65100/FFFFFF?text=Dholvani+Satsang'">
-        <div class="gallery-card-info">
-          <h3>ધોલવાણી ધામ સત્સંગ</h3>
-          <span>કેટેગરી: સત્સંગ</span>
-        </div>
-      </div>
-
-      <div class="gallery-card" data-category="melavada" data-title="સત્સંગ મેળાવડો">
-        <img src="../assets/images/gallery/sample-2.jpg" alt="સત્સંગ મેળાવડો" onerror="this.src='https://via.placeholder.com/600x600/BF360C/FFFFFF?text=Satsang+Melavado'">
-        <div class="gallery-card-info">
-          <h3>સત્સંગ મેળાવડો</h3>
-          <span>કેટેગરી: મેળાવડા</span>
-        </div>
-      </div>
-
-      <div class="gallery-card" data-category="seva" data-title="રક્તતુલા અને સેવા કાર્ય">
-        <img src="../assets/images/gallery/sample-3.jpg" alt="રક્તતુલા અને સેવા કાર્ય" onerror="this.src='https://via.placeholder.com/600x600/2E7D32/FFFFFF?text=Seva+Karya'">
-        <div class="gallery-card-info">
-          <h3>રક્તતુલા અને સેવા કાર્ય</h3>
-          <span>કેટેગરી: સેવા કાર્યો</span>
-        </div>
-      </div>
+  <!-- ગેલેરી ગ્રીડ -->
+  <main class="gallery-section">
+    <div class="container">
+      <div class="gallery-grid" id="galleryGrid"></div>
     </div>
   </main>
 
-  <!-- HD Lightbox Modal -->
-  <div class="lightbox" id="lightbox">
-    <button class="lightbox-close" id="lightboxClose">&times;</button>
-    <img src="" alt="HD Photo" class="lightbox-img" id="lightboxImg">
-    <div class="lightbox-title" id="lightboxTitle"></div>
-    <div class="lightbox-actions">
-      <a href="#" download class="action-btn btn-dl" id="btnDownload">⬇ HD ડાઉનલોડ</a>
-      <button class="action-btn btn-fb" id="btnShareFB">Facebook શેર</button>
-      <button class="action-btn btn-wa" id="btnShareWA">WhatsApp શેર</button>
-      <button class="action-btn btn-ig" id="btnShareIG">Instagram શેર</button>
+  <!-- HD Lightbox મોડલ -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target === this) closeLightbox();">
+    <div class="lb-content">
+      <button class="lb-close" onclick="closeLightbox()" aria-label="બંધ કરો">&times;</button>
+      <img id="lbImg" src="" alt="ફોટો">
+      <div class="lb-title" id="lbTitle"></div>
+      <div class="lb-actions">
+        <button class="lb-btn" style="background:var(--gold); color:#1A120E;" onclick="changePhoto(1)">← પાછળ</button>
+        <a id="lbDownload" href="" download class="lb-btn" style="background:var(--navy);">⬇ ડાઉનલોડ</a>
+        <a id="lbWa" href="" target="_blank" rel="noopener noreferrer" class="lb-btn" style="background:#1E8449;">WhatsApp</a>
+        <a href="https://www.facebook.com/manav.chodhariy.1?rdid=ZfiKc67vocjUp5so&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1D31Z3YZeo%2F#" target="_blank" rel="noopener noreferrer" class="lb-btn" style="background:#1877F2;">Facebook</a>
+        <a href="https://www.instagram.com/shree_ramjibapa_dholvani?utm_source=qr&cnvx=MXJqaTF6YmRxNmpvdQ==" target="_blank" rel="noopener noreferrer" class="lb-btn" style="background:#C13584;">Instagram</a>
+        <button class="lb-btn" style="background:var(--gold); color:#1A120E;" onclick="changePhoto(-1)">આગળ →</button>
+      </div>
     </div>
   </div>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3>શ્રી રામજીબાપા - ધોલવાણી</h3>
-          <p>રામ રામ રોડ, મુ.પો. ધોલવાણી, તા. ભિલોડા, જિ. અરવલ્લી, ગુજરાત - 383245</p>
-        </div>
-        <div>
-          <h3>સોશિયલ મીડિયા</h3>
-          <ul>
-            <li><a href="https://www.youtube.com/c/shreemadramjibapa/videos" target="_blank" rel="noopener noreferrer">YouTube (@ShreeMadRamjibapa)</a></li>
-            <li><a href="submit-photo.html">તમારો ફોટો અપલોડ કરો</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>માહિતી</h3>
-          <ul>
-            <li><a href="about-us.html">અમારા વિશે</a></li>
-            <li><a href="privacy-policy.html">પ્રાઇવસી પોલિસી</a></li>
-            <li><a href="rules-regulations.html">નિયમો અને શરતો</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">© 2026 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી</div>
-    </div>
+  <!-- ફૂટર -->
+  <footer class="footer-bottom">
+    <div class="container">© 2027 પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી | સર્વ હક્કો અનામત.</div>
   </footer>
 
-  <script src="../assets/js/main.js"></script>
-  <script src="../assets/js/gallery.js"></script>
+  <script>
+    const totalPhotos = 80;
+    const basePath = "../assets/images/gallery/ramjibapa_dholvani_";
+    const ext = ".jpeg";
+    const categories = ["સત્સંગ", "મેળાવડા", "સેવા કાર્યો", "ભક્તો દ્વારા"];
+    const fbLink = "https://www.facebook.com/manav.chodhariy.1?rdid=ZfiKc67vocjUp5so&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1D31Z3YZeo%2F#";
+    const igLink = "https://www.instagram.com/shree_ramjibapa_dholvani?utm_source=qr&cnvx=MXJqaTF6YmRxNmpvdQ==";
+
+    const grid = document.getElementById("galleryGrid");
+    let currentIdx = totalPhotos;
+
+    for (let i = totalPhotos; i >= 1; i--) {
+      const cat = categories[i % categories.length];
+      const imgSrc = `${basePath}${i}${ext}`;
+      const title = `શ્રી રામજીબાપા - ધોલવાણી (#${i})`;
+      const waLink = "https://api.whatsapp.com/send?text=" + encodeURIComponent(title + " - https://ramjibapadholvani.github.io/pages/gallery.html");
+
+      const card = document.createElement("div");
+      card.className = "g-card";
+      card.dataset.cat = cat;
+      card.innerHTML = `
+        <div class="g-img-box" onclick="openLightbox(${i})">
+          <img src="${imgSrc}" alt="${title}" loading="lazy" onerror="this.closest('.g-card').style.display='none'">
+        </div>
+        <div class="g-body">
+          <div class="g-title">${title}</div>
+          <div class="g-cat">કેટેગરી: ${cat}</div>
+          <div class="g-actions">
+            <a href="${imgSrc}" download class="g-btn g-dl">⬇ ડાઉનલોડ</a>
+            <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="g-btn g-wa">WA</a>
+            <a href="${fbLink}" target="_blank" rel="noopener noreferrer" class="g-btn g-fb">FB</a>
+            <a href="${igLink}" target="_blank" rel="noopener noreferrer" class="g-btn g-ig">IG</a>
+          </div>
+        </div>
+      `;
+      grid.appendChild(card);
+    }
+
+    function filterPhotos(cat, btn) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll(".g-card").forEach(card => {
+        if (cat === "all" || card.dataset.cat === cat) {
+          card.style.display = "flex";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+
+    function openLightbox(idx) {
+      currentIdx = idx;
+      const src = `${basePath}${idx}${ext}`;
+      const title = `પરમ પૂજ્યશ્રી રામજીબાપા - ધોલવાણી (ફોટો #${idx})`;
+      document.getElementById("lbImg").src = src;
+      document.getElementById("lbTitle").textContent = title;
+      document.getElementById("lbDownload").href = src;
+      document.getElementById("lbWa").href = "https://api.whatsapp.com/send?text=" + encodeURIComponent(title + " - https://ramjibapadholvani.github.io/pages/gallery.html");
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    function changePhoto(step) {
+      let next = currentIdx + step;
+      if (next > totalPhotos) next = 1;
+      if (next < 1) next = totalPhotos;
+      openLightbox(next);
+    }
+  </script>
 </body>
 </html>
